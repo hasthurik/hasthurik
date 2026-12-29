@@ -6,57 +6,15 @@ Backend developer focused on **Java**, **Kotlin**, and the **Spring ecosystem**.
 
 ### Tech Stack
 
-<table>
-  <tr>
-    <td><strong>Languages</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Java-1e293b?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
-      <img src="https://img.shields.io/badge/Kotlin-1e293b?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
-      <img src="https://img.shields.io/badge/TypeScript-1e293b?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/SQL-1e293b?style=flat-square&logo=postgresql&logoColor=60A5FA" alt="SQL" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Backend & Frameworks</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Spring_Boot-1e293b?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
-      <img src="https://img.shields.io/badge/Spring_Security-1e293b?style=flat-square&logo=springsecurity&logoColor=6DB33F" alt="Spring Security" />
-      <img src="https://img.shields.io/badge/Hibernate-1e293b?style=flat-square&logo=hibernate&logoColor=BCAE79" alt="Hibernate" />
-      <img src="https://img.shields.io/badge/Camunda_BPMN-1e293b?style=flat-square&logo=camunda&logoColor=FC5D0D" alt="Camunda BPMN" />
-      <img src="https://img.shields.io/badge/GraphQL-1e293b?style=flat-square&logo=graphql&logoColor=E10098" alt="GraphQL" />
-      <img src="https://img.shields.io/badge/JWT-1e293b?style=flat-square&logo=jsonwebtokens&logoColor=FB015B" alt="JWT" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Data & Messaging</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-1e293b?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Apache_Kafka-1e293b?style=flat-square&logo=apachekafka&logoColor=FFFFFF" alt="Apache Kafka" />
-      <img src="https://img.shields.io/badge/Flyway-1e293b?style=flat-square&logo=flyway&logoColor=CC0200" alt="Flyway" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>DevOps & Infrastructure</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Docker-1e293b?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
-      <img src="https://img.shields.io/badge/Kubernetes-1e293b?style=flat-square&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
-      <img src="https://img.shields.io/badge/Linux-1e293b?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
-      <img src="https://img.shields.io/badge/Prometheus-1e293b?style=flat-square&logo=prometheus&logoColor=E6522C" alt="Prometheus" />
-      <img src="https://img.shields.io/badge/GitLab-1e293b?style=flat-square&logo=gitlab&logoColor=FC6D26" alt="GitLab" />
-      <img src="https://img.shields.io/badge/Git-1e293b?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Build, Testing & Automation</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Gradle-1e293b?style=flat-square&logo=gradle&logoColor=06B6D4" alt="Gradle" />
-      <img src="https://img.shields.io/badge/Maven-1e293b?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" />
-      <img src="https://img.shields.io/badge/JUnit_5-1e293b?style=flat-square&logo=junit5&logoColor=25A162" alt="JUnit 5" />
-      <img src="https://img.shields.io/badge/REST_Assured-1e293b?style=flat-square&logo=swagger&logoColor=85EA2D" alt="REST Assured" />
-      <img src="https://img.shields.io/badge/n8n-1e293b?style=flat-square&logo=n8n&logoColor=EA4B71" alt="n8n" />
-    </td>
-  </tr>
-</table>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,kotlin,ts,spring,hibernate,graphql,postgres,kafka,docker,kubernetes,linux,prometheus,gitlab,git,gradle,maven&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,kotlin,ts,spring,hibernate,graphql,postgres,kafka,docker,kubernetes,linux,prometheus,gitlab,git,gradle,maven&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java,kotlin,ts,spring,hibernate,graphql,postgres,kafka,docker,kubernetes,linux,prometheus,gitlab,git,gradle,maven&perline=8&theme=dark" alt="Tech Stack" />
+  </picture>
+</p>
+
+<sub>Also working with: <code>Spring Security</code> · <code>Camunda BPMN</code> · <code>Flyway</code> · <code>JWT</code> · <code>JUnit 5</code> · <code>REST Assured</code> · <code>Testcontainers</code> · <code>n8n</code></sub>
 
 ---
 
