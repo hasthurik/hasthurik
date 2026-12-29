@@ -1,18 +1,25 @@
-<div align="center">
-  <img width="100%" src="./assets/header.svg" alt="Vitaly — Java Backend Developer" />
-</div>
+# Hi, I'm Vitaly Krasitsky
 
-<p align="center">
-  Building reliable backend services, event-driven microservices, custom Spring Boot starters, and developer tools.
+**Java / Kotlin Backend Developer** · Saint Petersburg, Russia
+
+<p>
+  <a href="https://t.me/krasik43">
+    <img src="https://img.shields.io/badge/Telegram-@krasik43-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="mailto:vkubik09@mail.ru">
+    <img src="https://img.shields.io/badge/Email-vkubik09@mail.ru-005FF9?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" />
+  </a>
 </p>
 
 ---
 
 ### About Me
 
-- Backend developer specializing in **Java** and the **Spring ecosystem** (`Spring Boot`, `Spring Security`, `Spring Data JPA`, `Spring AOP`).
-- Experienced with **PostgreSQL**, **Flyway** migrations, **Apache Kafka**, **Docker / Testcontainers**, and observability (**Actuator**, **Micrometer**, **Prometheus**).
-- Interested in clean architecture, automated REST API testing (**JUnit 5**, **REST Assured**), and AI developer tooling.
+Backend developer with commercial experience in **Kotlin / Spring Boot** and hands-on expertise in **Java** microservices. I build reliable REST & GraphQL APIs, event-driven services with **Apache Kafka**, **BPMN / Camunda** workflows, and automated integration test suites.
+
+- **Experience:** Backend Developer Intern at **T-Bank** (*SME Credit TurnoverLoan* — `Kotlin`, `Spring Boot`, `Camunda BPMN`, `Kafka`, `GraphQL`, `TypeScript`, `Docker`, `n8n`).
+- **Education:** M.Sc. in Automation of Technological Processes at **SPbSUT** (2027), B.Sc. (2025).
+- **Programs & Hackathons:** Graduate of **T1 Open School (Java Developer)** and participant in **MTS TrueTech Hackathon** (AI-powered JSON schema generator backend).
 
 ---
 
@@ -20,13 +27,23 @@
 
 <table>
   <tr>
-    <td><strong>Backend</strong></td>
+    <td><strong>Languages</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend & Frameworks</strong></td>
+    <td>
       <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
       <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
+      <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate" />
+      <img src="https://img.shields.io/badge/Camunda_BPMN-FC5D0D?style=for-the-badge&logo=camunda&logoColor=white" alt="Camunda BPMN" />
+      <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
       <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-      <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
     </td>
   </tr>
   <tr>
@@ -38,20 +55,24 @@
     </td>
   </tr>
   <tr>
-    <td><strong>DevOps & Observability</strong></td>
+    <td><strong>DevOps & Infrastructure</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
       <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
+      <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
     </td>
   </tr>
   <tr>
-    <td><strong>Testing & Tooling</strong></td>
+    <td><strong>Build, Testing & Automation</strong></td>
     <td>
+      <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
+      <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
       <img src="https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
       <img src="https://img.shields.io/badge/REST_Assured-43B02A?style=for-the-badge&logo=swagger&logoColor=white" alt="REST Assured" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
     </td>
   </tr>
 </table>
@@ -62,12 +83,12 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [**ChatFlow**](https://github.com/hasthurik/ChatFlow) | Microservice-based chat backend with user management, event streaming, and metrics monitoring | `Java` `Spring Boot` `Kafka` `PostgreSQL` `Flyway` `Prometheus` `Docker` |
-| [**MyStarter**](https://github.com/hasthurik/MyStarter) | Custom auto-configured Spring Boot logging starter powered by AOP and Kafka | `Java` `Spring Boot` `Spring AOP` `Kafka` `PostgreSQL` `Flyway` |
+| [**ChatFlow**](https://github.com/hasthurik/ChatFlow) | Microservice-based chat backend with user management, event streaming, and Prometheus metrics | `Java` `Spring Boot` `Kafka` `PostgreSQL` `Flyway` `Prometheus` `Docker` |
+| [**MyStarter**](https://github.com/hasthurik/MyStarter) | Custom auto-configured Spring Boot starter for AOP logging, monitoring, and Kafka event publishing (T1 Open School) | `Java` `Spring Boot` `Spring AOP` `Kafka` `PostgreSQL` `Flyway` |
+| [**microservicesProject**](https://github.com/hasthurik/microservicesProject) | Microservice banking backend with PostgreSQL, Flyway migrations, and Docker Testcontainers | `Java` `Spring Boot` `PostgreSQL` `Flyway` `Testcontainers` `Docker` |
 | [**limit-share**](https://github.com/hasthurik/limit-share) | Google Antigravity plugin for live Gemini & Claude/GPT quota monitoring and team sharing via GitHub Gist | `HTML` `JavaScript` `GitHub Gist` |
-| [**microservicesProject**](https://github.com/hasthurik/microservicesProject) | Spring Boot microservice application with containerized PostgreSQL via Testcontainers | `Java` `Spring Boot` `PostgreSQL` `Flyway` `Testcontainers` `Docker` |
-| [**EventManagement**](https://github.com/hasthurik/EventManagement) | Event management REST API with validation, security, and DTO mapping | `Java` `Spring Boot` `Spring Security` `PostgreSQL` `MapStruct` |
-| [**BlogApp**](https://github.com/hasthurik/BlogApp) | Blogging platform backend featuring stateless JWT authentication and role-based security | `Java` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` |
+| [**BlogApp**](https://github.com/hasthurik/BlogApp) | Blogging platform REST API with JWT authentication, Spring Security, filtering, and search | `Java` `Spring Boot` `Hibernate` `Spring Security` `JWT` `PostgreSQL` |
+| [**EventManagement**](https://github.com/hasthurik/EventManagement) | Event management REST API with validation, security, and MapStruct DTO mapping | `Java` `Spring Boot` `Spring Security` `PostgreSQL` `MapStruct` |
 | [**petstore-api-tests**](https://github.com/hasthurik/petstore-api-tests) | Automated REST API CRUD test suite for Swagger Petstore | `Java` `JUnit 5` `REST Assured` `Jackson` `Maven` |
 
 ---
