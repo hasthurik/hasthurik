@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=180&section=header&text=Vitaly&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%26%20Microservices&descAlignY=62&descSize=17&animation=fadeIn" alt="Vitaly — Java Backend Developer" />
+  <img width="100%" src="./assets/header.svg" alt="Vitaly — Java Backend Developer" />
 </div>
 
 <p align="center">
