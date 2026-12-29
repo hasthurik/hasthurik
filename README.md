@@ -15,7 +15,7 @@ Backend developer focused on **Java**, **Kotlin**, and the **Spring ecosystem**.
 </p>
 
 <p align="center">
-  <sub>Also working with: <code>Spring Security</code> · <code>Camunda BPMN</code> · <code>Flyway</code> · <code>JWT</code> · <code>JUnit 5</code> · <code>REST Assured</code> · <code>Testcontainers</code> · <code>n8n</code></sub>
+  <sub>Also working with: <code>Spring Security</code> · <code>Camunda BPMN</code> · <code>Flyway</code> · <code>JWT</code> · <code>Swagger / OpenAPI</code> · <code>MapStruct</code> · <code>JUnit 5</code> · <code>REST Assured</code> · <code>Testcontainers</code> · <code>n8n</code></sub>
 </p>
 
 ---
