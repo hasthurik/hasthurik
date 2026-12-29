@@ -6,7 +6,7 @@ Backend developer focused on **Java**, **Kotlin**, and the **Spring ecosystem**.
 
 ### Tech Stack
 
-<p>
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Ckotlin%2Cts%2Cspring%2Chibernate%2Cgraphql%2Cpostgres%2Ckafka%2Cdocker%2Ckubernetes%2Clinux%2Cprometheus%2Cgitlab%2Cgit%2Cgradle%2Cmaven&perline=8&theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Ckotlin%2Cts%2Cspring%2Chibernate%2Cgraphql%2Cpostgres%2Ckafka%2Cdocker%2Ckubernetes%2Clinux%2Cprometheus%2Cgitlab%2Cgit%2Cgradle%2Cmaven&perline=8&theme=light" />
@@ -14,7 +14,9 @@ Backend developer focused on **Java**, **Kotlin**, and the **Spring ecosystem**.
   </picture>
 </p>
 
-<sub>Also working with: <code>Spring Security</code> · <code>Camunda BPMN</code> · <code>Flyway</code> · <code>JWT</code> · <code>JUnit 5</code> · <code>REST Assured</code> · <code>Testcontainers</code> · <code>n8n</code></sub>
+<p align="center">
+  <sub>Also working with: <code>Spring Security</code> · <code>Camunda BPMN</code> · <code>Flyway</code> · <code>JWT</code> · <code>JUnit 5</code> · <code>REST Assured</code> · <code>Testcontainers</code> · <code>n8n</code></sub>
+</p>
 
 ---
 
