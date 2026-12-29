@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/ascii-cat.gif" alt="ASCII cat deploying to prod" width="460" />
-</p>
-
 ### Java / Kotlin Backend Developer
 
 Backend developer focused on **Java**, **Kotlin**, and the **Spring ecosystem**. I build REST & GraphQL APIs, event-driven microservices with **Apache Kafka**, **BPMN / Camunda** workflows, custom Spring Boot starters, and automated integration test suites.
