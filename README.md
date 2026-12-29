@@ -71,20 +71,3 @@ Backend developer focused on **Java**, **Kotlin**, and the **Spring ecosystem**.
 | [**BlogApp**](https://github.com/hasthurik/BlogApp) | Blogging platform REST API with JWT authentication, Spring Security, filtering, and search | `Java` `Spring Boot` `Hibernate` `Spring Security` `JWT` `PostgreSQL` |
 | [**EventManagement**](https://github.com/hasthurik/EventManagement) | Event management REST API with validation, security, and MapStruct DTO mapping | `Java` `Spring Boot` `Spring Security` `PostgreSQL` `MapStruct` |
 | [**petstore-api-tests**](https://github.com/hasthurik/petstore-api-tests) | Automated REST API CRUD test suite for Swagger Petstore | `Java` `JUnit 5` `REST Assured` `Jackson` `Maven` |
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=hasthurik&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=hasthurik&show_icons=true&theme=default&hide_border=true" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=hasthurik&show_icons=true&theme=github_dark&hide_border=true" alt="hasthurik's GitHub Stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hasthurik&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hasthurik&layout=compact&theme=default&hide_border=true" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasthurik&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
-  </picture>
-</p>
