@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/ascii-cat.gif" alt="ASCII cat running mvn test" width="480" />
+  <img src="./assets/ascii-cat.gif?v=2" alt="ASCII cat running mvn test" width="480" />
 </p>
 
 ### Java / Kotlin Backend Developer
