@@ -8,9 +8,9 @@ Backend developer focused on **Java**, **Kotlin**, and the **Spring ecosystem**.
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,kotlin,ts,spring,hibernate,graphql,postgres,kafka,docker,kubernetes,linux,prometheus,gitlab,git,gradle,maven&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,kotlin,ts,spring,hibernate,graphql,postgres,kafka,docker,kubernetes,linux,prometheus,gitlab,git,gradle,maven&perline=8&theme=light" />
-    <img src="https://skillicons.dev/icons?i=java,kotlin,ts,spring,hibernate,graphql,postgres,kafka,docker,kubernetes,linux,prometheus,gitlab,git,gradle,maven&perline=8&theme=dark" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Ckotlin%2Cts%2Cspring%2Chibernate%2Cgraphql%2Cpostgres%2Ckafka%2Cdocker%2Ckubernetes%2Clinux%2Cprometheus%2Cgitlab%2Cgit%2Cgradle%2Cmaven&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Ckotlin%2Cts%2Cspring%2Chibernate%2Cgraphql%2Cpostgres%2Ckafka%2Cdocker%2Ckubernetes%2Clinux%2Cprometheus%2Cgitlab%2Cgit%2Cgradle%2Cmaven&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java%2Ckotlin%2Cts%2Cspring%2Chibernate%2Cgraphql%2Cpostgres%2Ckafka%2Cdocker%2Ckubernetes%2Clinux%2Cprometheus%2Cgitlab%2Cgit%2Cgradle%2Cmaven&perline=8&theme=dark" alt="Tech Stack" />
   </picture>
 </p>
 
