@@ -1,25 +1,12 @@
-# Hi, I'm Vitaly Krasitsky
+# Hi, I'm Vitaly
 
-**Java / Kotlin Backend Developer** · Saint Petersburg, Russia
-
-<p>
-  <a href="https://t.me/krasik43">
-    <img src="https://img.shields.io/badge/Telegram-@krasik43-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
-  <a href="mailto:vkubik09@mail.ru">
-    <img src="https://img.shields.io/badge/Email-vkubik09@mail.ru-005FF9?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" />
-  </a>
-</p>
+**Java / Kotlin Backend Developer**
 
 ---
 
 ### About Me
 
-Backend developer with commercial experience in **Kotlin / Spring Boot** and hands-on expertise in **Java** microservices. I build reliable REST & GraphQL APIs, event-driven services with **Apache Kafka**, **BPMN / Camunda** workflows, and automated integration test suites.
-
-- **Experience:** Backend Developer Intern at **T-Bank** (*SME Credit TurnoverLoan* — `Kotlin`, `Spring Boot`, `Camunda BPMN`, `Kafka`, `GraphQL`, `TypeScript`, `Docker`, `n8n`).
-- **Education:** M.Sc. in Automation of Technological Processes at **SPbSUT** (2027), B.Sc. (2025).
-- **Programs & Hackathons:** Graduate of **T1 Open School (Java Developer)** and participant in **MTS TrueTech Hackathon** (AI-powered JSON schema generator backend).
+Backend developer focused on **Java**, **Kotlin**, and the **Spring ecosystem**. I build REST & GraphQL APIs, event-driven microservices with **Apache Kafka**, **BPMN / Camunda** workflows, custom Spring Boot starters, and automated integration test suites.
 
 ---
 
@@ -84,8 +71,8 @@ Backend developer with commercial experience in **Kotlin / Spring Boot** and han
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [**ChatFlow**](https://github.com/hasthurik/ChatFlow) | Microservice-based chat backend with user management, event streaming, and Prometheus metrics | `Java` `Spring Boot` `Kafka` `PostgreSQL` `Flyway` `Prometheus` `Docker` |
-| [**MyStarter**](https://github.com/hasthurik/MyStarter) | Custom auto-configured Spring Boot starter for AOP logging, monitoring, and Kafka event publishing (T1 Open School) | `Java` `Spring Boot` `Spring AOP` `Kafka` `PostgreSQL` `Flyway` |
-| [**microservicesProject**](https://github.com/hasthurik/microservicesProject) | Microservice banking backend with PostgreSQL, Flyway migrations, and Docker Testcontainers | `Java` `Spring Boot` `PostgreSQL` `Flyway` `Testcontainers` `Docker` |
+| [**MyStarter**](https://github.com/hasthurik/MyStarter) | Custom auto-configured Spring Boot starter for AOP logging, monitoring, and Kafka event publishing | `Java` `Spring Boot` `Spring AOP` `Kafka` `PostgreSQL` `Flyway` |
+| [**microservicesProject**](https://github.com/hasthurik/microservicesProject) | Spring Boot microservice backend with PostgreSQL, Flyway migrations, and Docker Testcontainers | `Java` `Spring Boot` `PostgreSQL` `Flyway` `Testcontainers` `Docker` |
 | [**limit-share**](https://github.com/hasthurik/limit-share) | Google Antigravity plugin for live Gemini & Claude/GPT quota monitoring and team sharing via GitHub Gist | `HTML` `JavaScript` `GitHub Gist` |
 | [**BlogApp**](https://github.com/hasthurik/BlogApp) | Blogging platform REST API with JWT authentication, Spring Security, filtering, and search | `Java` `Spring Boot` `Hibernate` `Spring Security` `JWT` `PostgreSQL` |
 | [**EventManagement**](https://github.com/hasthurik/EventManagement) | Event management REST API with validation, security, and MapStruct DTO mapping | `Java` `Spring Boot` `Spring Security` `PostgreSQL` `MapStruct` |
